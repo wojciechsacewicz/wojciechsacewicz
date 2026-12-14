@@ -1,8 +1,8 @@
 <a href="https://sacewi.cz/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/baltic-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/baltic-day.svg">
-    <img width="100%" src="./assets/baltic-day.svg" alt="hey, i'm Wojtek! :) AI-native developer at Idego and co-founder at llmpolska. Visit sacewi.cz.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wojciechsacewicz/wojciechsacewicz/main/assets/baltic-night.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wojciechsacewicz/wojciechsacewicz/main/assets/baltic-day.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/wojciechsacewicz/wojciechsacewicz/main/assets/baltic-day.svg" alt="hey, i'm Wojtek! :) AI-native developer at Idego and co-founder at llmpolska. Visit sacewi.cz.">
   </picture>
 </a>
 
@@ -18,5 +18,5 @@ No AI slop produced here! :DD
 - **Product judgment**
 - **Design engineering**
 
-<a href="https://sacewi.cz/"><img src="./assets/portfolio.svg" alt="sacewi.cz → my website. Check it out, all the good stuff is in there!" width="100%"></a><br>
-<a href="https://sacewi.cz/work/hacknation-2026"><img src="./assets/finalist.svg" alt="HackNation 2026 Top 5 Finalist" width="44%"></a><a href="https://www.credly.com/badges/e35f76a6-83e8-4305-bfe5-abce30bfee6d"><img src="./assets/architect.svg" alt="Claude Certified Architect - Foundations, Anthropic" width="56%"></a>
+<a href="https://sacewi.cz/"><img src="https://raw.githubusercontent.com/wojciechsacewicz/wojciechsacewicz/main/assets/portfolio.svg" alt="sacewi.cz → my website. Check it out, all the good stuff is in there!" width="100%"></a><br>
+<a href="https://sacewi.cz/work/hacknation-2026"><img src="https://raw.githubusercontent.com/wojciechsacewicz/wojciechsacewicz/main/assets/finalist.svg" alt="HackNation 2026 Top 5 Finalist" width="44%"></a><a href="https://www.credly.com/badges/e35f76a6-83e8-4305-bfe5-abce30bfee6d"><img src="https://raw.githubusercontent.com/wojciechsacewicz/wojciechsacewicz/main/assets/architect.svg" alt="Claude Certified Architect - Foundations, Anthropic" width="56%"></a>
